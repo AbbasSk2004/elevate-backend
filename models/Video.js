@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const VideoSchema = new mongoose.Schema({
   title: {
     type: String,
-    required: true,
+    required: false,
     default: '',
   },
   thumbnail: {
@@ -16,7 +16,7 @@ const VideoSchema = new mongoose.Schema({
   },
   duration: {
     type: String,
-    default: '0:00',
+    default: '',
   },
   order: {
     type: Number,
